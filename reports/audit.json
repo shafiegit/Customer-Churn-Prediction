@@ -1,0 +1,12 @@
+{
+  "rows": 3150,
+  "missing": 0,
+  "duplicate_rows": 300,
+  "repeated_profiles": 365,
+  "charge_code_10": 7,
+  "train": 2527,
+  "test": 623,
+  "train_churn": 398,
+  "test_churn": 97,
+  "overlapping_profiles": 0
+}
